@@ -1,0 +1,72 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2026-12-09T10:19:56.710Z",
+        "line": 4,
+        "name": "Verify login with valid credentials",
+        "description": "",
+        "id": "adactin-hotel-login-functionality;verify-login-with-valid-credentials",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 4622268700,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "user is on the Adactin login page",
+            "match": {
+              "location": "Loginstep.user_is_on_the_Adactin_login_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 172031700,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "user enters valid username and password",
+            "match": {
+              "location": "Loginstep.user_enters_valid_username_and_password()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1231469100,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "user clicks the login button",
+            "match": {
+              "location": "Loginstep.user_clicks_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 283038600,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "user should navigate to the Search Hotel page",
+            "match": {
+              "location": "Loginstep.user_should_navigate_to_the_Search_Hotel_page()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Adactin Hotel Login Functionality",
+    "description": "",
+    "id": "adactin-hotel-login-functionality",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/Login.feature",
+    "tags": []
+  }
+]

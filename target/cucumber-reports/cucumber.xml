@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="1" time="6.48929">
+    <testcase classname="Adactin Hotel Login Functionality" name="Verify login with valid credentials" time="6.48929">
+        <system-out><![CDATA[Given user is on the Adactin login page.....................................passed
+When user enters valid username and password................................passed
+And user clicks the login button............................................passed
+Then user should navigate to the Search Hotel page..........................passed
+]]></system-out>
+    </testcase>
+</testsuite>
